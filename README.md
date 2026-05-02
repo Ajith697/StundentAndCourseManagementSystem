@@ -145,3 +145,25 @@ java -cp out com.airtribe.learntrack.Main
 | Enums | `EnrollmentStatus`, `CourseStatus` |
 | Custom exceptions | `EntityNotFoundException`, `InvalidInputException` |
 | Collections | `ArrayList` used throughout repositories |
+
+
+
+LearnTrack is a focused exercise in building a real-world-style application using only Core Java  
+fundamentals. Through this project, several key concepts were put into practice together rather   
+than in isolation:
+
+- **Encapsulation** keeps entity state protected and accessible only through controlled           
+  interfaces.
+- **Inheritance and polymorphism** reduce code duplication and allow the `Person` hierarchy to be
+  extended cleanly without touching existing code.
+- **Layered architecture** (entity → repository → service → UI) separates concerns so that        
+  business logic, data storage, and user interaction each live in their own place — making the code
+  easier to read, test, and extend.
+- **Custom exceptions** (`EntityNotFoundException`, `InvalidInputException`) replace cryptic      
+  crashes with meaningful, user-friendly error messages.
+- **Static utility classes** (`IdGenerator`, `InputValidator`) centralise cross-cutting concerns
+  so they are written once and reused everywhere.
+
+This project forms a strong foundation. Natural next steps include persisting data to a file or   
+database, adding a proper test suite with JUnit, and eventually moving toward a web-based API —
+all of which build directly on the patterns established here
